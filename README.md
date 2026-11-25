@@ -1,0 +1,32 @@
+# wignix-utilities
+
+Packages written for WigNix that have no upstream project of their own.
+They are xbps-src templates under `srcpkgs/` and build against a WigNix
+`void-packages` tree (see `wignix-packages`).
+
+## Packages
+
+| package | what it is |
+| --- | --- |
+| `wignix-display` | Configures displays as they are plugged in, plus a headless output. |
+| `wignix-fan` | ThinkPad fan guard: full speed from 82 °C until it drops under 70 °C. |
+| `wignix-helium-extras` | Policy, flags and page rules for the Helium browser. |
+| `wignix-installer` | The WigNix installer: no network step, rootfs repo, headless marker. |
+| `wignix-record` | Records part of the screen with the system's audio (Shift+Print). |
+| `wignix-vnc` | VNC mirror of the X display, headless capable, off by default. |
+| `wmaker-desktop` | Window Maker session defaults shipped with the desktop. |
+| `sandy-sysctl` | sysctl and module-load defaults for the Sandy Bridge build. |
+
+## Machine packages
+
+One package is selected at install time from the machine's DMI:
+
+| package | machine |
+| --- | --- |
+| `w520-modifications` | ThinkPad W520 (Quadro 2000M on nouveau). |
+| `macpro2013-modifications` | Mac Pro 6,1 (FirePro on amdgpu, BCM4360 WiFi). |
+
+## Building
+
+These are xbps-src templates. Drop them into `srcpkgs/` of a
+`wignix-packages` checkout and build with `./xbps-src pkg <name>`.

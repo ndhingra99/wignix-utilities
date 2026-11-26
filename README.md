@@ -11,8 +11,6 @@ They are xbps-src templates under `srcpkgs/` and build against a WigNix
 | `wignix-display` | Configures displays as they are plugged in, plus a headless output. |
 | `wignix-fan` | ThinkPad fan guard: full speed from 82 °C until it drops under 70 °C. |
 | `wignix-helium-extras` | Policy, flags and page rules for the Helium browser. |
-| `wignix-installer` | The WigNix installer: no network step, rootfs repo, headless marker. |
-| `wignix-record` | Records part of the screen with the system's audio (Shift+Print). |
 | `wignix-vnc` | VNC mirror of the X display, headless capable, off by default. |
 | `wmaker-desktop` | Window Maker session defaults shipped with the desktop. |
 | `sandy-sysctl` | sysctl and module-load defaults for the Sandy Bridge build. |
@@ -30,3 +28,11 @@ One package is selected at install time from the machine's DMI:
 
 These are xbps-src templates. Drop them into `srcpkgs/` of a
 `wignix-packages` checkout and build with `./xbps-src pkg <name>`.
+
+## Split out
+
+Two packages that used to live here have their own repositories, because
+they carry real source rather than configuration:
+
+- `wignix-record` — https://github.com/ndhingra99/wignix-record
+- `wignix-installer` — https://github.com/ndhingra99/wignix-installer

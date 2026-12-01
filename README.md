@@ -40,5 +40,6 @@ they carry real source rather than configuration:
 
 ## Server
 
-`server/` holds what runs on wignix.net to serve the package repository
-over SSH; see [server/README.md](./server/README.md).
+The setup for the machine that serves the package repository over SSH
+lives in `wignix-website` (`server/` there). `wignix-enroll` below is the
+client side.

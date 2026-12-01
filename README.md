@@ -9,6 +9,7 @@ They are xbps-src templates under `srcpkgs/` and build against a WigNix
 | package | what it is |
 | --- | --- |
 | `wignix-display` | Configures displays as they are plugged in, plus a headless output. |
+| `wignix-enroll` | Enrols a user's SSH key with the package repository. |
 | `wignix-fan` | ThinkPad fan guard: full speed from 82 °C until it drops under 70 °C. |
 | `wignix-helium-extras` | Policy, flags and page rules for the Helium browser. |
 | `wignix-vnc` | VNC mirror of the X display, headless capable, off by default. |
@@ -36,3 +37,8 @@ they carry real source rather than configuration:
 
 - `wignix-record` — https://github.com/ndhingra99/wignix-record
 - `wignix-installer` — https://github.com/ndhingra99/wignix-installer
+
+## Server
+
+`server/` holds what runs on wignix.net to serve the package repository
+over SSH; see [server/README.md](./server/README.md).

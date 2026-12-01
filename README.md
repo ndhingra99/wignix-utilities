@@ -7,6 +7,7 @@ against the `i586` branch of `wignix-packages`, which carries the same files.
 | package | what it is |
 | --- | --- |
 | `tp770-modifications` | ThinkPad 770 tuning: loads the CS4232 audio driver with its fixed resources, sets the GRUB video mode and the kernel command line (framebuffer console, APM). |
+| `wignix-enroll` | Enrols a user's SSH key with the package repository. |
 | `wignix-growroot` | On the first boot of a disk image, grows the root partition and filesystem to the whole drive. |
 | `xf86-video-trident` | The X.org Trident driver with the 770's X configuration (depth 16, no GLX, ShadowFB). |
 
@@ -14,3 +15,8 @@ against the `i586` branch of `wignix-packages`, which carries the same files.
 
 Drop them into `srcpkgs/` of a `wignix-packages` checkout on the `i586`
 branch and build with `./xbps-src -a i586 pkg <name>`.
+
+## Server
+
+`server/` holds what runs on wignix.net to serve the package repository
+over SSH; see [server/README.md](./server/README.md).

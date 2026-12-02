@@ -25,6 +25,13 @@ One package is selected at install time from the machine's DMI:
 | `w520-modifications` | ThinkPad W520 (Quadro 2000M on nouveau). |
 | `macpro2013-modifications` | Mac Pro 6,1 (FirePro on amdgpu, BCM4360 WiFi). |
 
+The X1 Nano has its own disc (branch `tiger` of `wignix-mklive`), which
+installs its package directly:
+
+| package | machine |
+| --- | --- |
+| `x1nano-modifications` | ThinkPad X1 Nano Gen 1 (Iris Xe, with the `linux-tiger` kernel). |
+
 ## Building
 
 These are xbps-src templates. Drop them into `srcpkgs/` of a

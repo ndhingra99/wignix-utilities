@@ -14,7 +14,7 @@ against the `i586` branch of `wignix-packages`, which carries the same files.
 ## Building
 
 Drop them into `srcpkgs/` of a `wignix-packages` checkout on the `i586`
-branch and build with `./xbps-src -a i586 pkg <name>`.
+branch and build with `./xbps-src -A x86_64 -a i586 pkg <name>`.
 
 ## Server
 

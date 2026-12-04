@@ -10,7 +10,7 @@ against the `i586` branch of `wignix-packages`, which carries the same files.
 | `rtw8822b-firmware` | Firmware for the Netgear A6150 USB WiFi adapter (RTL8812BU). |
 | `wignix-enroll` | Enrols a user's SSH key with the package repository. |
 | `wignix-growroot` | On the first boot of a disk image, grows the root partition and filesystem to the whole drive. |
-| `xf86-video-trident` | The X.org Trident driver with the 770's X configuration (depth 16, no GLX, ShadowFB). |
+| `xf86-video-trident` | The X.org Trident driver with the 770's X configuration (depth 16, no GLX, Direct acceleration). |
 
 ## Building
 

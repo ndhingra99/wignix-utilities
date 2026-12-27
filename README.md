@@ -14,7 +14,7 @@ They are xbps-src templates under `srcpkgs/` and build against a WigNix
 | `wignix-helium-extras` | Policy, flags and page rules for the Helium browser. |
 | `wignix-vnc` | VNC mirror of the X display, headless capable, off by default. |
 | `wmaker-desktop` | Window Maker session defaults shipped with the desktop. |
-| `sandy-sysctl` | sysctl and module-load defaults for the Sandy Bridge build. |
+| `sandy-sysctl`, `ivy-sysctl`, `tiger-sysctl` | sysctl and module-load defaults for the W520, the Mac Pro 6,1 and the X1 Nano (one per machine). |
 
 ## Machine packages
 
